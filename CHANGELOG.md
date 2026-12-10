@@ -10,6 +10,17 @@ bumps are non-breaking bugfixes only.
 
 ## [Unreleased]
 
+### Security
+
+- Cleared every open RustSec advisory: rusqlite 0.41 / libsqlite3-sys 0.39.1
+  (bundled SQLite CVE, RUSTSEC-2026-0459), serde_json 1.0.157 (RUSTSEC-2026-0649,
+  -0650, -0659), url 2.5.9 (RUSTSEC-2026-0592), quinn-udp 0.5.16
+  (RUSTSEC-2026-0538), rustix 1.1.6 (unsound, RUSTSEC-2026-0486), and the yanked
+  serde 1.0.229 / pin-project-lite 0.2.17. chrono's "unmaintained" notice
+  (RUSTSEC-2026-0543, no patched release) is acknowledged in `deny.toml`.
+- **MSRV is now Rust 1.89** (was 1.88), because rusqlite 0.41 requires it.
+- VS Code extension: minimatch override raised to `^11.0.7` (GHSA-cf2h-pxjq-68xw).
+
 ### Removed
 
 - **Forge, the autonomous Planner → Coder → Verifier → Submitter pipeline.**
