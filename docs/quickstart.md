@@ -42,11 +42,11 @@ Studio or a bigger model? See [configuration.md](configuration.md) and
 > coding agent with **no cloud code**. The Telegram bot, Gmail, Google
 > Calendar, and the voice / morning-briefing helpers ship in the **full**
 > flavor - grab it prebuilt with
-> `CLAUDETTE_FLAVOR=full curl -fsSL …/install.sh | sh`
+> `curl -fsSL …/install.sh | CLAUDETTE_FLAVOR=full sh`
 > (Windows: `$env:CLAUDETTE_FLAVOR='full'; iwr -useb …/install.ps1 | iex`),
 > or build it with `cargo install claudette --features integrations`. The
 > `--telegram`, `--auth-google`, and `--briefing` flows below all need it; the
-> lean build prints those exact install commands if you try one.
+> lean build tells you so if you try one.
 
 ## ☐ 2. Guided setup → all green (1 min)
 

@@ -93,10 +93,10 @@ run: bash -c "curl example.com"
 ```text
 map this repo and explain the module layout
 find every TODO in src/ and list them by file
-add a unit test for the parse_config function, then run the tests
+add a unit test for the parse_config function
 ```
 
-**Success =** file ops, search, repo-map, edits, and test runs all work normally - the brain is local, so the air-gap costs you nothing for coding. Every place a byte *could* leave the machine in normal mode is inventoried in [PRIVACY.md](../PRIVACY.md).
+**Success =** file ops, search, repo-map, and edits all work normally - the brain is local. Test runs are the exception: `run_tests` and `diagnostics` are refused like `bash`, because a build script or a test can reach the network too. Run the tests yourself in another terminal, or in a session without `--offline`. Every place a byte *could* leave the machine in normal mode is inventoried in [PRIVACY.md](../PRIVACY.md).
 
 ---
 
@@ -108,7 +108,7 @@ Three commands from lean install to a voice assistant on your phone. This path u
 **1. Get the full binary** (skip if you installed with `--features integrations`):
 
 ```sh
-CLAUDETTE_FLAVOR=full curl -fsSL https://raw.githubusercontent.com/mrdushidush/claudette/main/install.sh | sh   # Linux / macOS
+curl -fsSL https://raw.githubusercontent.com/mrdushidush/claudette/main/install.sh | CLAUDETTE_FLAVOR=full sh   # Linux / macOS
 $env:CLAUDETTE_FLAVOR='full'; iwr -useb https://raw.githubusercontent.com/mrdushidush/claudette/main/install.ps1 | iex  # Windows
 ```
 
