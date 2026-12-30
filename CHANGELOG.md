@@ -21,6 +21,13 @@ bumps are non-breaking bugfixes only.
 - **MSRV is now Rust 1.89** (was 1.88), because rusqlite 0.41 requires it.
 - VS Code extension: minimatch override raised to `^11.0.7` (GHSA-cf2h-pxjq-68xw).
 
+### Fixed
+
+- The lean build's hint for getting the full flavor on Linux/macOS (shown by
+  `--telegram`, `--auth-google`, `--briefing` and the setup wizard) set
+  `CLAUDETTE_FLAVOR` for `curl` instead of the installer, so following it
+  installed the lean build again. The docs had the same line (#299).
+
 ### Removed
 
 - **Forge, the autonomous Planner → Coder → Verifier → Submitter pipeline.**

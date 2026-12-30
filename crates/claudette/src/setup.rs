@@ -190,7 +190,7 @@ pub fn run() -> i32 {
             note("  full walkthrough: docs/first-success.md#assistant");
         } else {
             note("this is the lean coding-only build — grab the prebuilt full flavor:");
-            note("  Linux/macOS: CLAUDETTE_FLAVOR=full curl -fsSL https://raw.githubusercontent.com/mrdushidush/claudette/main/install.sh | sh");
+            note("  Linux/macOS: curl -fsSL https://raw.githubusercontent.com/mrdushidush/claudette/main/install.sh | CLAUDETTE_FLAVOR=full sh");
             note("  Windows:     $env:CLAUDETTE_FLAVOR='full'; iwr -useb https://raw.githubusercontent.com/mrdushidush/claudette/main/install.ps1 | iex");
             note("  (or, with a Rust toolchain: cargo install claudette --features integrations)");
         }

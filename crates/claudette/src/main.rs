@@ -688,8 +688,8 @@ fn integrations_notice(flag: &str, missing: &str) -> String {
         "{flag} needs the `integrations` feature — this is a coding-only build (the default), so \
          {missing}.\n\
          Get the prebuilt full binary (no Rust toolchain needed):\n\
-           Linux/macOS: CLAUDETTE_FLAVOR=full curl -fsSL \
-         https://raw.githubusercontent.com/mrdushidush/claudette/main/install.sh | sh\n\
+           Linux/macOS: curl -fsSL \
+         https://raw.githubusercontent.com/mrdushidush/claudette/main/install.sh | CLAUDETTE_FLAVOR=full sh\n\
            Windows:     $env:CLAUDETTE_FLAVOR='full'; iwr -useb \
          https://raw.githubusercontent.com/mrdushidush/claudette/main/install.ps1 | iex\n\
          Or with a Rust toolchain: cargo install claudette --features integrations"
