@@ -52,7 +52,7 @@ is broken - the flag is telling you what to install.
 
 **Fixes:**
 - Grab the prebuilt **full** flavor:
-  `CLAUDETTE_FLAVOR=full curl -fsSL …/install.sh | sh`
+  `curl -fsSL …/install.sh | CLAUDETTE_FLAVOR=full sh`
   (Windows: `$env:CLAUDETTE_FLAVOR='full'; iwr -useb …/install.ps1 | iex`).
 - With a Rust toolchain: `cargo install claudette --features integrations`.
 - Staying lean is a valid choice - the coding agent and the air-gap are all in
