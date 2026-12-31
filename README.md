@@ -4,6 +4,8 @@
 
 It also ships **[Q56](#-q56-which-local-model-is-actually-worth-running)** - a hidden-test benchmark that measures which local model is actually worth running, with no LLM judge anywhere in the loop.
 
+**[See the website](https://mrdushidush.github.io/claudette/)**
+
 [![Crates.io](https://img.shields.io/crates/v/claudette.svg)](https://crates.io/crates/claudette)
 [![CI](https://github.com/mrdushidush/claudette/actions/workflows/ci.yml/badge.svg)](https://github.com/mrdushidush/claudette/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
