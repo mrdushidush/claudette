@@ -13,9 +13,14 @@ version = 2
 # A yanked crate in the lockfile means a `--locked` build pulls a version the
 # author retracted — treat it as hard a failure as a CVE.
 yanked = "deny"
-# ignore = [
-#   # "RUSTSEC-0000-0000", # why it's tolerated + tracking link
-# ]
+ignore = [
+  # chrono is flagged unmaintained (informational, no patched version exists).
+  # It is not a vulnerability. claudette uses it across ~20 modules and `cron`
+  # depends on it, so swapping to jiff/time is a refactor of its own, not a
+  # security fix. Drop this entry once that migration lands.
+  # https://github.com/chronotope/chrono/issues/1768
+  { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained; no patch; migration to jiff tracked separately" },
+]
 
 [licenses]
 version = 2
